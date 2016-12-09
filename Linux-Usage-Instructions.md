@@ -1,7 +1,7 @@
 # Linux Usage Instructions:
 
 
-## NOTE: DjangoSourceControl was developed in windows using visual studio. However it works perfectly well under linux as well. 
+_NOTE: DjangoSourceControl was developed in windows using visual studio. However it works perfectly well under linux as well._
 
 
 The reccomended method of using django source control is within a python virtual environment. Below are instructions on how to setup a virtual enviornment and then run the django test server for djangosourcecontrol
