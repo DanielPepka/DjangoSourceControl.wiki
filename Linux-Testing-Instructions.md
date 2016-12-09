@@ -1,6 +1,3 @@
-# Linux Usage Instructions:
-
-
 _NOTE: DjangoSourceControl was developed in windows using visual studio. However it works perfectly well under linux as well._
 
 
